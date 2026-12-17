@@ -46,3 +46,7 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Not submitted for Lab L4
+/android/
+pubspec.lock
